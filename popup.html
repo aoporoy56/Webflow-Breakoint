@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 15px;
+      width: 250px;
+      background-color: #f0f0f5;
+      color: #333333;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    h3 {
+      margin-top: 0;
+      margin-bottom: 15px;
+      text-align: center;
+      color: #007bff;
+    }
+
+    .toggle-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      padding: 8px 12px;
+      border-radius: 6px;
+      background-color: #ffffff;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+      transition: background 0.2s;
+      cursor: pointer;
+    }
+
+    .toggle-row:hover {
+      background-color: #e6f0ff;
+    }
+
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 40px;
+      height: 20px;
+    }
+
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: #ccc;
+      transition: 0.4s;
+      border-radius: 20px;
+    }
+
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 16px;
+      width: 16px;
+      left: 2px;
+      bottom: 2px;
+      background-color: white;
+      transition: 0.4s;
+      border-radius: 50%;
+    }
+
+    input:checked + .slider {
+      background-color: #007bff;
+    }
+
+    input:checked + .slider:before {
+      transform: translateX(20px);
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: #555555;
+      margin-top: 10px;
+    }
+
+    .footer a {
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <h3>Breakpoints</h3>
+
+    <label class="toggle-row">
+      XXL
+      <span class="switch">
+        <input type="checkbox" data-id="xxl" checked>
+        <span class="slider"></span>
+      </span>
+    </label>
+
+    <label class="toggle-row">
+      XL
+      <span class="switch">
+        <input type="checkbox" data-id="xl" checked>
+        <span class="slider"></span>
+      </span>
+    </label>
+
+    <label class="toggle-row">
+      Large
+      <span class="switch">
+        <input type="checkbox" data-id="large" checked>
+        <span class="slider"></span>
+      </span>
+    </label>
+
+    <label class="toggle-row">
+      Main
+      <span class="switch">
+        <input type="checkbox" data-id="main" checked>
+        <span class="slider"></span>
+      </span>
+    </label>
+
+    <label class="toggle-row">
+      Tablet
+      <span class="switch">
+        <input type="checkbox" data-id="medium" checked>
+        <span class="slider"></span>
+      </span>
+    </label>
+
+    <label class="toggle-row">
+      Mobile L
+      <span class="switch">
+        <input type="checkbox" data-id="small" checked>
+        <span class="slider"></span>
+      </span>
+    </label>
+
+    <label class="toggle-row">
+      Mobile
+      <span class="switch">
+        <input type="checkbox" data-id="tiny" checked>
+        <span class="slider"></span>
+      </span>
+    </label>
+  </div>
+
+  <div class="footer">
+    <a href="https://www.linkedin.com/in/sri-aopo-chandra-das-99a7a3173/" target="_blank">
+      Made by Aopo
+    </a>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

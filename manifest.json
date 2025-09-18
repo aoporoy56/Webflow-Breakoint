@@ -1,0 +1,19 @@
+{
+    "name": "Hide Webflow Breakpoints",
+    "description": "Extension to hide/show Webflow Designer breakpoints",
+    "version": "1.0",
+    "manifest_version": 3,
+    "permissions": [
+      "scripting",
+      "storage",
+      "tabs"
+    ],
+    "host_permissions": [
+      "https://webflow.com/*",
+      "https://*.webflow.com/*"
+    ],
+    "action": {
+      "default_popup": "popup.html"
+    }
+  }
+  
